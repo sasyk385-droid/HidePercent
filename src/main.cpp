@@ -1,4 +1,3 @@
-
 #include <Geode/modify/PlayLayer.hpp>
 
 using namespace geode::prelude;
@@ -9,6 +8,16 @@ class $modify(HidePercentPlayLayer, PlayLayer) {
 
         if (m_isPlatformer || !m_percentageLabel)
             return;
+
+        std::string text = m_percentageLabel->getString();
+
+        if ((m_isPracticeMode || m_isTestMode) &&
+            text.find('-') != std::string::npos &&
+            !text.empty() && text.back() == '%') {
+            text.pop_back();
+            m_percentageLabel->setString(text.c_str());
+            return;
+        }
 
         float percent = std::clamp(getCurrentPercent(), 0.f, 100.f);
 
