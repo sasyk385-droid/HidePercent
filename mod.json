@@ -1,0 +1,11 @@
+{
+  "geode": "v6.2.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "sasyk385.hidepercent",
+  "name": "Hide Percent",
+  "version": "v1.0.0",
+  "developer": "sasyk385",
+  "description": "Hides the percent sign during gameplay."
+}
