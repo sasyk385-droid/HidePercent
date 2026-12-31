@@ -21,4 +21,4 @@ class $modify(HidePercentPlayLayer, PlayLayer) {
                 std::to_string(static_cast<int>(percent)).c_str()
             );
         }
-    }
+    };
